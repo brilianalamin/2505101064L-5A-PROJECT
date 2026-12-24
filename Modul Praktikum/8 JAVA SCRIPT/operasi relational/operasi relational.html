@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<head>
+    <title>Contoh Program Javascript</title>
+
+    <script language = "javascript">
+        function test() {
+            let val1 = prompt("Nilai I :");
+            let val2 = prompt("Nilai II :");
+
+            val1 = Number(val1);
+            val2 = Number(val2);
+
+            document.write("<br>val1 == val2<br>");
+            document.write(val1 == val2);
+
+            document.write("<br>val1 != val2<br>");
+            document.write(val1 != val2);
+
+            document.write("<br>val1 > val2<br>");
+            document.write(val1 > val2);
+
+            document.write("<br>val1 < val2<br>");
+            document.write(val1 < val2);
+        }
+    </script>
+</head>
+
+<body>
+    <input type="button" name = "button1" value="Relational" onclick="test()">
+</body>
+</html>
+
+<!DOCTYPE html>
+<head>
+    <title>Contoh if-else</title>
+</head>
+
+<body>
+
+<script language = "javascript">
+    let nilai = prompt("Nilai (0-100): ", 0);
+    nilai = Number(nilai);
+
+    let hasil = "";
+
+    if (nilai >= 60)
+        hasil = "Lulus";
+    else
+        hasil = "Tidak Lulus";
+
+    document.write("Hasil: " + hasil);
+</script>
+
+</body>
+</html> TIF FT UNIPMA

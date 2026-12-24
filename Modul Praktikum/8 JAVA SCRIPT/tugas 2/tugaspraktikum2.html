@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tugas Praktikum No 2 </title>
+</head>
+<body>
+    <h1>Kalkulator Sederhana</h1>
+
+    <script language="javascript">
+    function tambah() {
+        var bil1 = document.kirim.bil1.value;
+        var bil2 = document.kirim.bil2.value;
+        document.kirim.hasil.value = parseInt(bil1) + parseInt(bil2);
+    }
+    function kurang() {
+        var bil1 = document.kirim.bil1.value;
+        var bil2 = document.kirim.bil2.value;
+        document.kirim.hasil.value = parseInt(bil1) - parseInt(bil2);
+    }
+    function kali() {
+        var bil1 = document.kirim.bil1.value;
+        var bil2 = document.kirim.bil2.value;
+        document.kirim.hasil.value = parseInt(bil1) * parseInt(bil2);
+    }
+    function bagi() {
+        var bil1 = document.kirim.bil1.value;
+        var bil2 = document.kirim.bil2.value;
+        document.kirim.hasil.value = parseInt(bil1) / parseInt(bil2);
+    }
+    </script>
+
+<form name="kirim">
+<table>
+    <tr>
+        <td>Bilangan 1</td>
+        <td><input type="text" name="bil1"></td>
+    </tr>
+    <tr>
+        <td>Bilangan 2</td>
+        <td><input type="text" name="bil2"></td>
+    </tr>
+    <tr>
+        <td>Hasil</td>
+        <td><input type="text" name="hasil" readonly></td>
+    </tr>
+    <tr>
+        <td colspan="1">
+            <input type="button" value=" + " onclick="tambah()">
+            <input type="button" value=" - " onclick="kurang()">
+            <input type="button" value=" x " onclick="kali()">
+            <input type="button" value=" / " onclick="bagi()">
+        </td>
+    </tr>
+</table>
+</form>
+<br>
+<hr>
+<script language="javascript">
+document.write("Dimodifikasi terakhir pada: " + document.lastModified);
+</script>
+
+</body>
+</html>

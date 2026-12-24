@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cek Bilangan Genap dan Ganjil</title>
+</head>
+<body>
+    <script>
+    function test() {
+        var val1 = document.kirim.T1.value;
+        if (val1 % 2 == 0)
+            document.kirim.T2.value = "Bilangan Genap";
+        else
+            document.kirim.T2.value = "Bilangan Ganjil";
+    }
+    </script>
+    <form name="kirim">
+        <p>
+            BIL
+            <input type="text" name="T1" size="20">
+            MERUPAKAN BIL
+            <input type="text" name="T2" size="20" readonly>
+        </p>
+        <p>
+            <input type="button" value="TEBAK" onclick="test()">
+        </p>
+    </form>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Objek Document</title>
+</head>
+<body>
+    <script>
+    function ubahWarnaLatar(warna) {
+        document.bgColor = warna;
+    }
+    function ubahWarnaTeks(warna) {
+        document.fgColor = warna;
+    }
+    </script>
+<h1>TES</h1>
+    <form>
+        <input type="button" value="Latar Belakang Hijau"
+            onclick="ubahWarnaLatar('green')">
+
+        <input type="button" value="Latar Belakang Putih"
+            onclick="ubahWarnaLatar('white')">
+
+        <input type="button" value="Teks Kuning"
+            onclick="ubahWarnaTeks('yellow')">
+
+        <input type="button" value="Teks Biru"
+            onclick="ubahWarnaTeks('blue')">
+    </form>
+</body>
+</html>
